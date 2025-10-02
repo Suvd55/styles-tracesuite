@@ -1,0 +1,24 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  padding: 40px;
+}
+h1, h2 {
+  color: #333;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+}
+pre {
+  background-color: #fff;
+  padding: 15px;
+  border: 1px solid #ddd;
+  overflow-x: auto;
+}
