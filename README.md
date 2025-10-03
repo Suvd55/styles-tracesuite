@@ -388,3 +388,30 @@ styles/
 ├── modal.css
 ├── dashboard.css
 README.md
+
+# styles/ ZIP Scaffold
+
+This folder contains modular CSS files for scalable UI systems used in traceSuite, Cloud Cafe, and Meatly 777.
+
+## Structure
+
+- `base.css` — Reset, typography
+- `theme.css` — Brand variables
+- `buttons.css` — Button styles
+- `forms.css` — Form inputs and validation
+- `trace.css` — QR/grid trace blocks
+- `layout.css` — Responsive layout
+- `modal.css` — Popup dialogs
+- `dashboard.css` — Admin panel UI
+
+## Usage
+
+In your HTML:
+
+```html
+<link rel="stylesheet" href="styles/theme.css">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/buttons.css">
+<link rel="stylesheet" href="styles/forms.css">
+<link rel="stylesheet" href="styles/trace.css">
+<link rel="stylesheet" href="styles/layout.css">

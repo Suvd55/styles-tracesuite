@@ -64,3 +64,21 @@ button {
 <link rel="stylesheet" href="styles/buttons.css">
 <link rel="stylesheet" href="styles/forms.css">
 <link rel="stylesheet" href="styles/trace.css">
+
+---
+
+## 🚀 2. Firebase Hosting preview scaffold
+
+### ✅ `firebase.json`
+
+```json
+{
+  "hosting": {
+    "public": "demo",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      { "source": "**", "destination": "/index.html" }
+    ]
+  }
+}
+
