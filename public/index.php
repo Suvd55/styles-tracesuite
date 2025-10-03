@@ -18,3 +18,30 @@ echo "Meatly 777 — QR trace dashboard is running!";
   <script src="script.js"></script>
 </body>
 </html>
+
+<?php
+// preview.php — QR trace preview scaffold
+
+echo "<!DOCTYPE html>
+<html>
+<head>
+  <title>QR Preview</title>
+  <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+  <h1>QR Trace Preview</h1>
+  <p>This is a Firebase-hosted preview page for scanned QR codes.</p>
+  <img src='images/arcode.png' alt='QR Preview' style='width:200px;'>
+</body>
+</html>";
+?>
+<?php
+echo "<!DOCTYPE html>
+<html>
+<head><title>Trace Preview</title></head>
+<body>
+  <h1>TraceSuite Preview</h1>
+  <img src='images/arcode.png' alt='QR Preview' style='width:200px;'>
+</body>
+</html>";
+?>

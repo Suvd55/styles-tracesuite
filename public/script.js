@@ -85,5 +85,27 @@ async function fetchTrace() {
 
   document.getElementById("result").innerHTML = html;
 }
+app.get('/tracesuite', (req, res) => {
+  res.status(200).json({ message: 'TraceSuite API is live!' });
+});
+// functions/index.js
+const express = require('express');
+const app = express();
 
+app.get('/traceSuite', (req, res) => {
+  res.status(200).json({ message: 'TraceSuite API is live!' });
+});
 
+app.listen(3000, () => console.log('Server running on port 3000'));
+
+{
+  "hosting": {
+    "public": "public",
+    "rewrites": [
+      {
+        "source": "/traceSuite",
+        "destination": "/preview.php"
+      }
+    ]
+  }
+}

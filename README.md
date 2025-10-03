@@ -415,3 +415,14 @@ In your HTML:
 <link rel="stylesheet" href="styles/forms.css">
 <link rel="stylesheet" href="styles/trace.css">
 <link rel="stylesheet" href="styles/layout.css">
+
+traceSuite/
+├── public/
+│   ├── index.html
+│   ├── preview.php
+│   ├── images/
+│   │   └── arcode.png
+│   ├── style.css
+│   └── script.js
+├── firebase.json
+├── .firebaserc

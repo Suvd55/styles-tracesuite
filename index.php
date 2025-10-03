@@ -122,3 +122,5 @@ QRcode::png("Meatly 777", "qrcodes/test.png");
 
 require_once(__DIR__ . "/checkQR.php");
 __checkFiles();
+
+

@@ -81,4 +81,36 @@ button {
     ]
   }
 }
+<a href="https://traceSuite.firebaseapp.com/qpreview.php">
+  <img src="images/qrcode.png" alt="QR Preview">
+</a>
+<script type="module">
+  import { preview } from "/__/firebase/preview-channel.js";
+  preview.init();
+</script>
 
+<a href="https://tracesuite.firebaseapp.com/preview.php">
+  <img src="images/arcode.png" alt="Preview">
+</a>
+
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
+
+<a href="https://traceSuite.firebaseapp.com/preview.php">
+  <img src="images/arcode.png" alt="QR Preview">
+</a>
+<script src="script.js"></script>
