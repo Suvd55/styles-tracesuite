@@ -1,0 +1,4 @@
+defaults:
+  meat_price_per_kg: 0
+  packaging_cost: 0
+items: []
