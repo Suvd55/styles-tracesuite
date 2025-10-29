@@ -1,21 +1,5 @@
-# Python
 __pycache__/
-*.py[cod]
-*.egg-info/
-venv/
 .venv/
-env/
-ENV/
-
-# macOS
+venv/
 .DS_Store
-
-# Node
-node_modules/
-
-# Editor
 .vscode/
-.idea/
-
-# other
-*.log
